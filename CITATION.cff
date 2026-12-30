@@ -5,6 +5,7 @@ message: >-
   software or an archived complete research dataset.
 title: "Measuring Counterfactual Fidelity in Machine Unlearning"
 type: software
+license: MIT
 authors:
   - family-names: Looney
     given-names: Matthew
@@ -21,4 +22,4 @@ abstract: >-
   Experimental infrastructure for comparing approximate machine unlearning to
   distributions of independently retrained models. Current software includes
   development pilots; no confirmed machine-unlearning effectiveness result is
-  established. Code is proprietary and subject to the repository LICENSE.
+  established. Code is available under the MIT License.

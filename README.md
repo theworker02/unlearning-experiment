@@ -5,7 +5,7 @@
 ![Software version](https://img.shields.io/badge/Software-v0.5.1-4359A5)
 ![Benchmark protocol](https://img.shields.io/badge/Benchmark-v0.5.0-586069)
 ![Research maturity](https://img.shields.io/badge/Status-Preliminary%20research-9C6B08)
-![License](https://img.shields.io/badge/License-Proprietary-555555)
+![License](https://img.shields.io/badge/License-MIT-555555)
 [![Zenodo pilot DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23540870.svg)](https://doi.org/10.5281/zenodo.23540870)
 
 **A reproducibility-oriented research framework for evaluating approximate machine unlearning against the *distribution* of models retrained without the requested data—not a single retraining seed.**
@@ -54,7 +54,7 @@ See the [methodology](docs/methodology.md), [study design](docs/tier2-experiment
 
 ## Quick start
 
-**Prerequisites:** Python 3.11–3.13, Git, a fresh virtual environment, and sufficient disk space for Python/PyTorch dependencies. The minimal Digits experiment uses scikit-learn's local dataset and does not require a dedicated GPU. **Review the [proprietary license](LICENSE) and obtain written permission before using or running this code where required.** Public access is not a grant of reuse rights.
+**Prerequisites:** Python 3.11–3.13, Git, a fresh virtual environment, and sufficient disk space for Python/PyTorch dependencies. The minimal Digits experiment uses scikit-learn's local dataset and does not require a dedicated GPU. See the [MIT License](LICENSE) for code reuse terms.
 
 ```bash
 git clone https://github.com/theworker02/unlearning-experiment.git
@@ -105,6 +105,6 @@ Inspect the [pilot analysis](reports/counterfactual_fidelity_pilot.md), [reposit
 
 For the **pilot preprint**, cite [DOI:10.5281/zenodo.23540870](https://doi.org/10.5281/zenodo.23540870). For the **software**, cite the repository, version, and exact Git commit using [CITATION.cff](CITATION.cff) and [CITATION.md](CITATION.md). The Zenodo DOI **does not** cover the current software/data tree.
 
-**License: Proprietary / all rights reserved.** Current code and materials are **not MIT-licensed**. See [LICENSE](LICENSE), [the license transition notice](LICENSE_TRANSITION_NOTICE.md), and [commercial licensing](COMMERCIAL.md). Dataset rights must be evaluated independently. This repository remains public to make its research design and limitations inspectable; public visibility alone does not permit commercial or scientific reuse beyond the written license.
+**Code license: MIT.** See [LICENSE](LICENSE), [the historical license transition notice](LICENSE_TRANSITION_NOTICE.md), and [commercial licensing](COMMERCIAL.md). Dataset rights must be evaluated independently. This repository remains public to make its research design and limitations inspectable; public visibility alone does not permit commercial or scientific reuse beyond the written license.
 
 Maintained by [Matthew Looney / Magnexis](https://github.com/theworker02). Research inquiries and corrections can be opened through the repository's [issue templates](https://github.com/theworker02/unlearning-experiment/issues/new/choose).
