@@ -53,10 +53,10 @@ def main() -> int:
         failures.append("README does not state software version")
     if f"benchmark protocol:** `{benchmark}`" not in readme.lower():
         failures.append("README does not state benchmark protocol version")
-    if "proprietary" not in read("LICENSE").lower():
-        failures.append("LICENSE does not identify the proprietary rights status")
-    if "license: mit" in read("CITATION.cff").lower():
-        failures.append("CITATION.cff incorrectly identifies an MIT license")
+    if not read("LICENSE").startswith("MIT License"):
+        failures.append("LICENSE must identify the MIT License")
+    if "license: MIT" not in read("CITATION.cff").splitlines():
+        failures.append("CITATION.cff must identify the MIT License")
     for name in ("README.md", "REPRODUCE.md", "REPRODUCIBILITY.md", "VERSIONING.md", "CITATION.md"):
         body = read(name)
         for target in re.findall(r'(?<!!)\[[^\]]+\]\(([^)]+)\)', body):

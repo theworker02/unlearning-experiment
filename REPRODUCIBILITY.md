@@ -28,4 +28,4 @@ Raw records are immutable and must not be overwritten or retagged as newer evide
 
 A pilot methodology manuscript and supplement **have** been archived on [Zenodo (DOI:10.5281/zenodo.23540870)](https://doi.org/10.5281/zenodo.23540870). That DOI **does not** identify a complete software, model, raw-data or R001 research release. There is no verified public R001 package, standalone software DOI, frozen confirmatory protocol, or demonstrated external R2/R3 reproduction. Publication gates are documented in [PUBLICATION_READINESS.md](PUBLICATION_READINESS.md).
 
-Current code is subject to the [proprietary license](LICENSE); separate written permission may be needed to execute the reproduction steps. This document records the technical contract, not a new grant of rights.
+Current code is available under the [MIT License](LICENSE). This document records the technical contract, not a new grant of rights.

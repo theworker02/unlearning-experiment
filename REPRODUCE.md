@@ -2,7 +2,7 @@
 
 This is a **staged reproduction guide**, not a guarantee that the flagship study or published paper is independently reproducible. The [pilot preprint](https://doi.org/10.5281/zenodo.23540870) is an archived *manuscript and supplement*; it is **not** a complete deposit of the software and raw experimental outputs.
 
-> **Rights and safety:** The current [LICENSE](LICENSE) is proprietary. Public source access does not itself authorize cloning, executing, modifying, or redistributing the material. Obtain applicable written authorization from the rightsholder before carrying out these steps. Datasets carry separate source licenses. Do not submit or replace a published experiment's immutable records.
+> **Rights and safety:** The [MIT License](LICENSE) permits running, modifying and redistributing the code. Datasets carry separate source licenses. Do not submit or replace a published experiment's immutable records.
 
 ## 1. Choose the level of reproduction
 
